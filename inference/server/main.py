@@ -12,8 +12,6 @@ from oasst_inference_server.settings import settings
 from oasst_shared.schemas import inference
 from prometheus_fastapi_instrumentator import Instrumentator
 
-import utils.transport
-import utils.session
 app = fastapi.FastAPI()
 
 

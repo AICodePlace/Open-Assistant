@@ -333,8 +333,6 @@ def main():
 
     import uvicorn
 
-import utils.transport
-import utils.session
     parser = argparse.ArgumentParser()
 
     parser.add_argument(

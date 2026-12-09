@@ -5,9 +5,9 @@
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
-    "build": "node init && tsc",
-    "start": "node init && tsc && node .",
-    "dev": "node init && concurrently \"tsc --watch\" \"npx nodemon\""
+    "build": "tsc",
+    "start": "tsc && node .",
+    "dev": "concurrently \"tsc --watch\" \"npx nodemon\""
   },
   "author": "MrlolDev",
   "license": "Apache-2.0",
